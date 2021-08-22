@@ -1,1 +1,1 @@
-Welcome to the musi-pi-sitelen-pona wiki!
+o kama pona!
