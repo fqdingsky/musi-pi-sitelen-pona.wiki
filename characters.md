@@ -1,0 +1,1 @@
+there are two in-game characters that you control through the story - soweli and kijetesantakalu (shortened to kije for typing speed)
